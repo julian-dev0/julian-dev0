@@ -10,7 +10,6 @@ I like systems that are simple, documented and keep running without babysitting.
 - 🐧 Day to day: Linux administration and DevOps
 - 🐍 Language of choice: Python
 - 🤖 Currently exploring: AI-assisted development workflows
-- 🌱 Open to: collaboration on small open-source tools
 
 ## Tech
 
