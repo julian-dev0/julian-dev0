@@ -22,12 +22,22 @@ I like systems that are simple, documented and keep running without babysitting.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord_bots-24292f?style=flat-square&logo=discord&logoColor=white)
 
-## Built with Claude
+## Claude power user
 
-I build and automate with AI agents every day — [Claude Code](https://claude.com/claude-code) is my main tool.
+I push AI agents as far as they go. [Claude Code](https://claude.com/claude-code) is my daily driver, wired into a setup I keep tuning:
+
+- 🧠 **Memory:** a Git-backed Obsidian vault every agent reads before it starts work — rules, decisions and project context live in one place
+- 🧩 **Skills:** a curated skill set for design, browser automation, code review and knowledge graphs — I even publish one: [design-better-inputs](https://github.com/julian-dev0/design-better-inputs)
+- 🤝 **Multi-agent:** Claude Code, Codex and Gemini follow the same rules; subagents take parallel work
+- ⚙️ **Automation:** hooks, scheduled tasks and n8n workflows on my own Debian server, plus local models via Ollama
+- 🔁 **Discipline:** everything is committed, documented and reproducible — agents write it down, not just do it
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-24292f?style=flat-square&logo=claude&logoColor=D97757)
-![Agent workflows](https://img.shields.io/badge/AI--assisted-workflows-24292f?style=flat-square)
+![Skills](https://img.shields.io/badge/Agent_Skills-24292f?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-24292f?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-24292f?style=flat-square&logo=obsidian&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-24292f?style=flat-square&logo=n8n&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-24292f?style=flat-square&logo=ollama&logoColor=white)
 
 ## GitHub
 
