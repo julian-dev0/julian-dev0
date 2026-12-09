@@ -13,13 +13,42 @@ I like systems that are simple, documented and keep running without babysitting.
 
 ## Tech
 
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-24292f?style=flat-square&logo=gnubash&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-24292f?style=flat-square&logo=php&logoColor=white)
+![Roblox](https://img.shields.io/badge/Roblox-24292f?style=flat-square&logo=roblox&logoColor=white)
+
+**Frontend & apps**<br>
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-24292f?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-24292f?style=flat-square&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-24292f?style=flat-square&logo=threedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-24292f?style=flat-square&logo=electron&logoColor=white)
+
+**Backend & data**<br>
+![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-24292f?style=flat-square&logo=sqlite&logoColor=white)
+
+**Infra & ops**<br>
 ![Linux](https://img.shields.io/badge/Linux-24292f?style=flat-square&logo=linux&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-24292f?style=flat-square&logo=debian&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-24292f?style=flat-square&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-24292f?style=flat-square&logo=apache&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-24292f?style=flat-square&logo=nginx&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-24292f?style=flat-square&logo=systemd&logoColor=white)
+![Let's Encrypt](https://img.shields.io/badge/Let%27s%20Encrypt-24292f?style=flat-square&logo=letsencrypt&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-24292f?style=flat-square&logo=cloudflare&logoColor=white)
+
+**Dev workflow**<br>
 ![Git](https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord_bots-24292f?style=flat-square&logo=discord&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292f?style=flat-square&logo=githubactions&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-24292f?style=flat-square&logo=playwright&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-24292f?style=flat-square&logo=vitest&logoColor=white)
+![Discord bots](https://img.shields.io/badge/Discord%20bots-24292f?style=flat-square&logo=discord&logoColor=white)
 
 ## Claude power user
 
