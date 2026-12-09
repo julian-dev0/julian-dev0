@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Julian — Linux &amp; DevOps Administrator">
+  <style>
+    :root { --bg:#ffffff; --fg:#0f172a; --muted:#64748b; --line:#e2e8f0; --accent:#4f46e5; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#f0f6fc; --muted:#8b949e; --line:#21262d; --accent:#818cf8; } }
+    .bg{fill:var(--bg)} .line{stroke:var(--line)} .fg{fill:var(--fg)} .muted{fill:var(--muted)} .acc{fill:var(--accent)}
+    text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .cursor{animation:blink 1.1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+    .fade{animation:fade .9s ease-out both} .d2{animation-delay:.15s} .d3{animation-delay:.3s}
+    @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion: reduce){.cursor,.fade{animation:none}}
+  </style>
+  <rect class="bg" width="900" height="220" rx="14"/>
+  <rect class="line" x=".5" y=".5" width="899" height="219" rx="14" fill="none"/>
+  <rect class="acc fade" x="48" y="52" width="36" height="4" rx="2"/>
+  <text class="fg fade d2" x="48" y="112" font-size="46" font-weight="700" letter-spacing="-1">Hi, I'm Julian<tspan class="acc">.</tspan></text>
+  <text class="muted fade d3" x="48" y="150" font-size="20">Linux &amp; DevOps Administrator · Python &amp; open-source enthusiast</text>
+  <text class="muted fade d3" x="48" y="184" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">~ $ <tspan class="fg">building things that keep running</tspan><tspan class="acc cursor"> ▍</tspan></text>
+</svg>
