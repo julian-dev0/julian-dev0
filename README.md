@@ -22,18 +22,19 @@ I like systems that are simple, documented and keep running without babysitting.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord_bots-24292f?style=flat-square&logo=discord&logoColor=white)
 
-## Stats
+## Built with Claude
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=julian-dev0&show_icons=true&hide_border=true&bg_color=00000000&title_color=818cf8&icon_color=818cf8&text_color=c9d1d9&rank_icon=github">
-    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=julian-dev0&show_icons=true&hide_border=true&bg_color=00000000&title_color=4f46e5&icon_color=4f46e5&text_color=475569&rank_icon=github" height="165">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=julian-dev0&layout=compact&hide_border=true&bg_color=00000000&title_color=818cf8&text_color=c9d1d9">
-    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=julian-dev0&layout=compact&hide_border=true&bg_color=00000000&title_color=4f46e5&text_color=475569" height="165">
-  </picture>
-</p>
+I build and automate with AI agents every day — [Claude Code](https://claude.com/claude-code) is my main tool, running on a Claude Max plan.
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-24292f?style=flat-square&logo=claude&logoColor=D97757)
+![Claude Max](https://img.shields.io/badge/Claude-Max-24292f?style=flat-square&logo=anthropic&logoColor=white)
+![Agent workflows](https://img.shields.io/badge/AI--assisted-workflows-24292f?style=flat-square)
+
+## GitHub
+
+![Followers](https://img.shields.io/github/followers/julian-dev0?style=flat-square&label=followers&color=24292f&labelColor=24292f&logo=github)
+![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjulian-dev0&query=%24.public_repos&style=flat-square&label=public%20repos&color=24292f&labelColor=24292f)
+![Member since](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjulian-dev0&query=%24.created_at&style=flat-square&label=member%20since&color=24292f&labelColor=24292f)
 
 ## Contribution snake
 
