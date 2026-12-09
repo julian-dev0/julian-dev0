@@ -24,10 +24,9 @@ I like systems that are simple, documented and keep running without babysitting.
 
 ## Built with Claude
 
-I build and automate with AI agents every day — [Claude Code](https://claude.com/claude-code) is my main tool, running on a Claude Max plan.
+I build and automate with AI agents every day — [Claude Code](https://claude.com/claude-code) is my main tool.
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-24292f?style=flat-square&logo=claude&logoColor=D97757)
-![Claude Max](https://img.shields.io/badge/Claude-Max-24292f?style=flat-square&logo=anthropic&logoColor=white)
 ![Agent workflows](https://img.shields.io/badge/AI--assisted-workflows-24292f?style=flat-square)
 
 ## GitHub
