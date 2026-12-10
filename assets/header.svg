@@ -13,6 +13,6 @@
   <rect class="line" x=".5" y=".5" width="899" height="219" rx="14" fill="none"/>
   <rect class="acc fade" x="48" y="52" width="36" height="4" rx="2"/>
   <text class="fg fade d2" x="48" y="112" font-size="46" font-weight="700" letter-spacing="-1">Hi, I'm Julian<tspan class="acc">.</tspan></text>
-  <text class="muted fade d3" x="48" y="150" font-size="20">Linux &amp; DevOps Administrator · Python &amp; open-source enthusiast</text>
+  <text class="muted fade d3" x="48" y="150" font-size="20">Linux &amp; DevOps Administrator · AI &amp; open-source enthusiast</text>
   <text class="muted fade d3" x="48" y="184" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">~ $ <tspan class="fg">building things that keep running</tspan><tspan class="acc cursor"> ▍</tspan></text>
 </svg>
