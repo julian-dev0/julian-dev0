@@ -10,7 +10,7 @@ I like systems that are simple, documented and keep running without babysitting.
 - 🐧 Day to day: Linux administration and DevOps
 - 🐍 Language of choice: Python
 - 🤖 Currently exploring: AI-assisted development workflows
-- 🧩 I love building agent skills — like [design-better-inputs](https://github.com/julian-dev0/design-better-inputs)
+- 🧩 I love building agent skills — like [design-better-inputs](https://github.com/julian-dev0/design-sense)
 
 
 
